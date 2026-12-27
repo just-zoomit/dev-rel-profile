@@ -32,7 +32,7 @@ export const codelabs: Codelab[] = [
     duration: "30 min",
     difficulty: "Intermediate",
     technologies: ["Express", "MongoDB", "Node.js"],
-    url: "https://just-zoomit.github.io/enable-rtms-zoomapp-sdk/#0",
+    url: "https://just-zoomit.github.io/enable-rtms-zoomapp-sdk-codelab/#0",
   },
   {
     title: "Get started with Zoom Contact Center apps SDK",
@@ -40,7 +40,7 @@ export const codelabs: Codelab[] = [
     duration: "30 min",
     difficulty: "Intermediate",
     technologies: [ "Next.JS", "TailwindCSS","ShadCN",],
-    url: "https://just-zoomit.github.io/zcc-get-started-codelab/#0",
+    url: "https://just-zoomit.github.io/zcc-get-nextjs-started-codelab/#0",
   },
   {
     title: "Getting started with Zoom Apps SDK",
