@@ -9,33 +9,7 @@ import { codelabs as labs } from "@/lib/content/codelabs/codelabs";
 
 const WorkShowcase = () => {
   
-  const blogPosts = [
-    {
-      title: "Programmatically create a user and assign scheduling privilege",
-      excerpt: "A guide to create a user and assign scheduling privilege programmatically.",
-      date: "2024-01-15",
-      readTime: "8 min read",
-      tags: ["Postman", "JavaScript", "Best Practices"],
-      url: "https://developers.zoom.us/blog/create-a-user-assign-scheduling-privilege/"
-
-    },
-    {
-      title: "How to create a sample JWT for the Meeting SDKs",
-      excerpt: "A guide to create a sample JWT for the Meeting SDK.",
-      date: "2024-01-08",
-      readTime: "6 min read",
-      tags: ["JWT", "JavaScript", "Best Practices"],
-      url: "https://developers.zoom.us/blog/create-sample-jwt-meeting-sdk/"
-    },
-    {
-      title: "Preparing your Meeting SDK app for review",
-      excerpt: "A guide to create a sample JWT for the Meeting SDK.",
-      date: "2023-12-20",
-      readTime: "4 min read",
-      tags: ["JWT", "JavaScript", "Best Practices"],
-      url: "https://developers.zoom.us/blog/prepare-meeting-sdk-app-for-review/"
-    }
-  ];
+  const blogPosts = blogs.slice(0, 3);
 
   const codelabs = labs
 
@@ -68,7 +42,7 @@ const WorkShowcase = () => {
                 <CardHeader>
                   <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
                     <Calendar className="h-4 w-4" />
-                    {new Date(post.date).toLocaleDateString()}
+                    {new Date(post.date).toLocaleDateString(undefined, { timeZone: "UTC" })}
                     <Clock className="h-4 w-4 ml-2" />
                     {post.readTime}
                   </div>
