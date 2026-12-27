@@ -31,7 +31,7 @@ const Contact = () => {
     { icon: Github, href: "https://github.com/just-zoomit", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/donte-small/", label: "LinkedIn" },
     { icon: Twitter, href: "https://x.com/zoomit_advocate", label: "Twitter" },
-    { icon: Youtube, href: "https://www.youtube.com/@donte-ai/playlists", label: "ZoomClips" },
+    { icon: Youtube, href: "https://www.youtube.com/@donte-ai/playlists", label: "YouTube" },
     { icon: TvMinimalPlay, href: "https://success.zoom.us/clips/share/play-list/60d74e5aa7b4432588161bef13c896be", label: "ZoomClips" }
   ];
 
@@ -94,11 +94,11 @@ const Contact = () => {
         <div className="mt-16 text-center bg-gradient-card p-8 rounded-2xl">
           <h3 className="text-2xl font-semibold mb-4">Stay in the Loop</h3>
           <p className="text-muted-foreground mb-6 max-w-md mx-auto">
-            Get notified when I publish new blog posts, codelabs, and developer resources.
+            Explore my latest articles, build notes, and developer resources.
           </p>
           <Button variant="hero" size="lg" asChild>
-            <a href="https://tracking-zoom-meeting-participants.hashnode.dev/newsletter" target="_blank" rel="noopener noreferrer">
-              Subscribe to Newsletter
+            <a href="https://donte-blogs.hashnode.dev/" target="_blank" rel="noopener noreferrer">
+              Read The AI Ecosystem
             </a>
           </Button>
         </div>
